@@ -17,3 +17,12 @@ class Visitante:
         self.nombre = nombre
         # Guardamos el motivo de la visita
         self.motivo = motivo
+    # GETTERS
+    def get_cedula(self):
+        return self.cedula
+
+    def get_nombre(self):
+        return self.nombre
+
+    def get_motivo(self):
+        return self.motivo
